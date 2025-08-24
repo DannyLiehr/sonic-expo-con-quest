@@ -1,25 +1,14 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import Achievements from './components/Achievements';
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
+const App = () => {
+    return (
+        <div>
+            <h1>Sonic Expo - Con Quest</h1>
+            <p>This is a mini game to log "achievements" during Sonic Expo. Until 2026's schedule is announced, this will use 2025's schedule. There's no prize for doing this, nor is there a requirement to do all of these.</p>
+            <Achievements />
+        </div>
+    );
+};
 
 export default App;
