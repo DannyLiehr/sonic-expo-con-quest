@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sonic-expo-con-quest/static/css/main.7815b68e.css",
+    "main.js": "/sonic-expo-con-quest/static/js/main.af4f25c1.js",
+    "static/js/453.b7bb65d3.chunk.js": "/sonic-expo-con-quest/static/js/453.b7bb65d3.chunk.js",
+    "index.html": "/sonic-expo-con-quest/index.html",
+    "main.7815b68e.css.map": "/sonic-expo-con-quest/static/css/main.7815b68e.css.map",
+    "main.af4f25c1.js.map": "/sonic-expo-con-quest/static/js/main.af4f25c1.js.map",
+    "453.b7bb65d3.chunk.js.map": "/sonic-expo-con-quest/static/js/453.b7bb65d3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7815b68e.css",
+    "static/js/main.af4f25c1.js"
+  ]
+}
